@@ -17,5 +17,4 @@
 
 ![Annotation 2019-11-05 220538](https://user-images.githubusercontent.com/15385335/68270067-59438100-0019-11ea-8cdf-fad2b9ea5bf1.png)
 
-
-
+4. You can visualize a portion of this data by right click and select the appropriate data. _refer to the image below_
