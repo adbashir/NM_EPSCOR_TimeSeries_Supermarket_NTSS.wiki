@@ -1,6 +1,6 @@
-Please follow these steps to setup IG stack. We will be running two separate containers, one for influxdb and other for grafana. We will be using Host IP and ports (In this case public IP and ports of VM ). We assume that you already have docker installed in your VM. The VM which we have been using is Ubuntu 18.04 LTS. 
+## IG Stack
 
-* [YML for docker compose](#YML-for-docker-compose)
+Please follow these steps to setup IG stack. We will be running two separate containers, one for influxdb and other for grafana. We will be using Host IP and ports (In this case public IP and ports of VM ). We assume that you already have docker installed in your VM. The VM which we have been using is Ubuntu 18.04 LTS. 
 
 #### YML for docker compose
 
