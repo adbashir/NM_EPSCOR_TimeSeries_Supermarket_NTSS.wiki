@@ -1,5 +1,3 @@
-# NMEPSCOR - Grafana Dashboard
-
 ## Getting Started:
 
 ### How to login:
