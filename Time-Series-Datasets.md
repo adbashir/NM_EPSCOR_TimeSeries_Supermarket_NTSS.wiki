@@ -7,7 +7,7 @@
 
 ### Pyranometer Time Series:
 
-|         Properties     	|	|
+|         Properties     	|Values	|
 |-----------------------------	|---	|
 | Start Date/Time | 2017-12-07 15:35:10.960246|
 | End Date/Time               	|   2019-01-20 22:50:17.640944	|
@@ -27,20 +27,36 @@
 
 ### Anonymized Los Alamos utility data:
 
-|         Properties     	|	|
+|         Properties     	|Values	|
 |-----------------------------	|---	|
-| Start Date/Time | 2018-01-01 00:00:00|
-| End Date/Time               	|  2018-12-31 00:00:00	|
-| Instances                   	|   31,536,000	|
-| Frequency / Resolution                   	|   1 per Second	|
-| # of variables | 15 |
-| Data Description 	|   Synthetic multivariate time series data using Python 	|
-| Libraries used | Numpy, Pandas, Keras |
-| Physical Location of Sensor 	|   University of New Mexico	|
-| Data Location               	|   University of New Mexico	|
-| Creator                     	|   Adnan Bashir	|
-| Creator (Organization)      	|   University of New Mexico	|
-| Sponsor                     	|   	EPSCOR |
+
+|Start Date  | May 2013  |
+ 
+|End Date              	 |   Dec 2019	| 
+ 
+|Instances                   	 |   400 Million|	 
+ 
+|Frequency / Resolution                   	 |   15 Minutes |
+ 	
+|Data Type                   	 |   Float  |
+ 
+|Data Description 	 |  Multivariate Time Series |
+  
+|Data Collection Points (Meter)                   	 |  1658   |
+ 
+|Physical Location of Sensor 	 |   Los Alamos Utility	 |
+ 
+|Data Location               	 |   University of New Mexico |
+ 	
+|Creator                     	 |   Trilce P. Estrada	 |
+ 
+|Creator (Organization)      	 |   University of New Mexico	| 
+ 
+|Sponsor                     	 |   	EPSCOR  |
+ 
+|Data Header        	 |   	Instance ID, Time, Value|  
+ 
+|URL       	 |   www.sultana.cs.unm.edu:3000  |
 | Meta Data File Link           |  [synthetic1_metadata.xml](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/pyrano_metadata.json) 
 
 1. [Synthetic Multivariate Time Series Data - I](#Synthetic-Multivariate-Time-Series-Data-I) :
