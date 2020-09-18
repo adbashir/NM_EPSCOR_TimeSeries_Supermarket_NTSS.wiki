@@ -29,7 +29,6 @@
 
 |         Properties     	|Values	|
 |-----------------------------	|---	|
-
 |Start Date  | May 2013  |
  
 |End Date              	 |   Dec 2019	| 
@@ -57,7 +56,7 @@
 |Data Header        	 |   	Instance ID, Time, Value|  
  
 |URL       	 |   www.sultana.cs.unm.edu:3000  |
-| Meta Data File Link           |  [synthetic1_metadata.xml](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/pyrano_metadata.json) 
+| Meta Data File Link           |  [synthetic1_metadata.xml](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/pyrano_metadata.json) |
 
 1. [Synthetic Multivariate Time Series Data - I](#Synthetic-Multivariate-Time-Series-Data-I) :
 
