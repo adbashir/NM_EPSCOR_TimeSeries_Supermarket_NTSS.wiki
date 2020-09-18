@@ -1,5 +1,4 @@
 ## Following datasets have been added to our archive. 
-	|
 
 1. [Pyranometer Time Series](#Pyranometer-Time-Series) :
 
@@ -19,6 +18,7 @@
 | Creator                     	|   Manel  Martinez-Ramon	|
 | Creator (Organization)      	|   University of New Mexico	|
 | Sponsor                     	|   	EPSCOR |
+|URL       	 |   www.sultana.cs.unm.edu:3000  |
 | Meta Data File Link           |  [pyrano_metadata.json](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/pyrano_metadata.json) 	|
 
 2. [Anonymized Los Alamos utility data](#Anonymized-Los-Alamos-utility-data) :
@@ -43,7 +43,7 @@
 |Sponsor                     	 |   	EPSCOR  |
 |Data Header        	 |   	Instance ID, Time, Value|  
 |URL       	 |   www.sultana.cs.unm.edu:3000  |
-| Meta Data File Link           |  [synthetic1_metadata.xml](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/pyrano_metadata.json) |
+| Meta Data File Link           |  [LA_metadata.xml](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/LA_metadata.json) |
 
 1. [Synthetic Multivariate Time Series Data - I](#Synthetic-Multivariate-Time-Series-Data-I) :
 
