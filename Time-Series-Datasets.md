@@ -30,31 +30,18 @@
 |         Properties     	|Values	|
 |-----------------------------	|---	|
 |Start Date  | May 2013 |
- 
 |End Date |  Dec 2019| 
- 
 |Instances|  400 Million|	 
- 
-|Frequency / Resolution                   	 |   15 Minutes |
- 	
+|Frequency / Resolution                   	 |   15 Minutes |	
 |Data Type                   	 |   Float  |
- 
 |Data Description 	 |  Multivariate Time Series |
-  
 |Data Collection Points (Meter)                   	 |  1658   |
- 
 |Physical Location of Sensor 	 |   Los Alamos Utility	 |
- 
 |Data Location               	 |   University of New Mexico |
- 	
 |Creator                     	 |   Trilce P. Estrada	 |
- 
 |Creator (Organization)      	 |   University of New Mexico	| 
- 
 |Sponsor                     	 |   	EPSCOR  |
- 
 |Data Header        	 |   	Instance ID, Time, Value|  
- 
 |URL       	 |   www.sultana.cs.unm.edu:3000  |
 | Meta Data File Link           |  [synthetic1_metadata.xml](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/pyrano_metadata.json) |
 
