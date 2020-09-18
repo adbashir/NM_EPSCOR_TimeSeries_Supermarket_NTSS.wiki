@@ -29,11 +29,11 @@
 
 |         Properties     	|Values	|
 |-----------------------------	|---	|
-|Start Date  | May 2013  |
+|Start Date  | May 2013 |
  
-|End Date              	 |   Dec 2019	| 
+|End Date |  Dec 2019| 
  
-|Instances                   	 |   400 Million|	 
+|Instances|  400 Million|	 
  
 |Frequency / Resolution                   	 |   15 Minutes |
  	
