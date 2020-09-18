@@ -18,7 +18,7 @@
 | Creator                     	|   Manel  Martinez-Ramon	|
 | Creator (Organization)      	|   University of New Mexico	|
 | Sponsor                     	|   	EPSCOR |
-| Meta Data File Link           |  [metadata.xml](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/pyranometer_meta.xml) 	|
+| Meta Data File Link           |  [metadata.xml](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/pyrano_metadata.xml) 	|
 
 1. [Anonymized Los Alamos utility dataset](#Anonymized-Los-Alamos-utility-dataset) :
 
