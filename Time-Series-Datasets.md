@@ -19,7 +19,7 @@
 | Creator                     	|   Adnan Bashir	|
 | Creator (Organization)      	|   University of New Mexico	|
 | Sponsor                     	|   	EPSCOR |
-| Meta Data File Link           |  [synthetic1_metadata.xml](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/pyranometer_meta.xml) 	|
+| Meta Data File Link           |  [synthetic1_metadata.xml](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/pyrano_metadata.json) 	|
 
 
 
@@ -52,5 +52,5 @@
 | Creator                     	|   Manel  Martinez-Ramon	|
 | Creator (Organization)      	|   University of New Mexico	|
 | Sponsor                     	|   	EPSCOR |
-| Meta Data File Link           |  [metadata.xml](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/pyrano_meta.xml) 	|
+| Meta Data File Link           |  [pyrano_metadata.json](https://github.com/adbashir/NM_EPSCOR_TimeSeries_Supermarket_NTSS/blob/master/meta/pyrano_metadata.json) 	|
 
